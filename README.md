@@ -37,6 +37,5 @@ The app will open in your browser
 Upload your PDF
 Ask your question in the input box
 
-📫 Contact
-Developed by 
+📫Developed by 
 ## Kamla Safdar
