@@ -38,4 +38,5 @@ Upload your PDF
 Ask your question in the input box
 
 📫 Contact
-Developed by ## Kamla Safdar
+Developed by 
+## Kamla Safdar
